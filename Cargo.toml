@@ -1,0 +1,13 @@
+[package]
+name = "pacman"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pacman"
+path = "src/main.rs"
+
+[dependencies]
+ggez = "0.9"
+glam = "0.24"
+rand = "0.8"
